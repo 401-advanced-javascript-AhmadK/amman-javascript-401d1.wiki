@@ -1,1 +1,3 @@
-still reading 
+to create logic, workflow and applications you need to consistently define things from behavioral and physical standpoints, since JavaScript has a limited number of built-in data types, like objects, numbers, string ...etc. Data Modeling is the process of encoding real-world or conceptual idea in JavaScripts built in data types. it is important to to know that any idea can be presented in ant data structure.
+Modeling behaviors are based on the CRUD operation, CREATE to add a record to a data store, READ retrieve a record from a data store, UPDATE update a record within a data store and DELETE remove the record from a data store, data modeling is done by creating a new instance using .save() and delete record through it using .delete().
+Implementation is how data interacts with a persistence layer, normalizing data is a must, because this makes it much easier to gain and organize the data models.
