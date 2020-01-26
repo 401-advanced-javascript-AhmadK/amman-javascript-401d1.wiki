@@ -1,0 +1,3 @@
+Express is a JS Library, that is a event driven system, the routing is straight forward app.get('/thing',(req,res)=> {}), which is the same in vanilla JS and jQuery. in the request you have parameters or query strings, the response is responsible for sending data back to the browser, it has send() and status() methods. 
+Express Middlewares are functions that the request goes through, every function receives, request, response and next as parameters, middlewares are used for logging, Dynamic Model Loading, Browser, location, specific content and consistant data transition.
+CRUD stands for create, read, update and destory, for testing the server avoid the actual server for testing, export it to modules, then use supertest to run your test.  
