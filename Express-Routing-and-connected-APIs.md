@@ -1,0 +1,1 @@
+to manage routes you need to have separate modules from the main server, allowing to extract the logic, so routing changes the roles of the files in the server, the index.js is the Entry point, server.js is the exported server, models are for data and are known as data models, routes are for the routes and handlers.
