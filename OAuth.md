@@ -1,0 +1,7 @@
+OAUTH2.0 it is widely used in the the pop-up log-in dialog box, for example Github, facebook ...etc. OAuth is an open standard for access delegation, it is a way to give the application access by the user, without giving the password. when actually give authentacation you only given some personal information and access levels at google. when you use the QAuth you give the application to update or delete documents or access other services "as you".  
+
+OAuth work through a series of "handshakes", the app asks theuser if it is ok to login as them at some remote service and then begins the process of authentication and access. 
+
+Access code, you first need to grant the application permission, to do this you need <a> tag that will takethem to the service's authorization page, this tag should pass response_type=code, client_id=<your client id>, redirect_uri=<your redirect uri>, scope=<list of scopes> and state=<anything you want>, through a query string to the authorization server. 
+
+Access Token,if the user grants access to the application, the authorization server will redirect to a provided redirect URI callback with a code. then you exchange the code with an access token, by making a POST request to the authorization server and providing the following information,grant_type=authorization, code=<the code you received>, redirect_uri+REDIRECT_URI, client_id=<your client id> and client_secret=<your client secret>.  
