@@ -1,0 +1,7 @@
+Following a signin attempt, either Basic Authentication or OAuth, the service will produce a boolean to determine if the process is a success or not, if the server knows that the client making subsequent requests is allowed, it would be more efficient and secure. 
+
+Bearer token, is a way to stop sending the username+password or the Oauth processes over and over again. they are encoded JSON objects the "bear" or "contain" enough information for the server to assert that any client request that have a valid token must have originated from a client which is previously authenticated either by basic auth or OAuth, after recieving the Bearer token from the client the server  decode it, inspect the JSON object inside. 
+
+Json web token, is an open standard that defines a self-contained and compact way of transmitting information between parties as a JSON object. this information is verified because it is signed, using a secret or a public/private key pair using RSA or ECDSA. 
+
+JSON Web Tokens, are used in Authorization which is the most widely known reason to use JWT, this token gives the user access to routes, services ...etc. that are permitted with that token. and it is used in information exchange, like mentioned before it is a way of transmitting information in a secure manner, which only view able be the signature holders.
