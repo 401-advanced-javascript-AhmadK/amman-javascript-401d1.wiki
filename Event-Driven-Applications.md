@@ -1,0 +1,1 @@
+nearly everything in this world is event driven, Humans and machines are event driven, so how programming is event driven?, let's talk about JS, everything in JS is an object, and most actions are event driven, like UI events, Express routes, Model life cycle hooks, and React are event driven.
