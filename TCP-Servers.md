@@ -1,0 +1,9 @@
+Events Queues, NodeJS's architecture is build around the use of events, the EventEmitter  constructor emits events as instances, it is also a great way to handle asynch events, functions can be regristed as event listeners. multiple services can be connected by various protocols using proprietary APIs. this is done by using a queue. 
+
+OSI model, is a seven layer model, created in thwe mid 80's, which stands for (Open Systems Interconnection Reference Model),it can successfully describe the different processes in computer networking, and it is a widely used as a refernce in networked systems, as for the layers, layers 6 is a application layer, with a data protocol unit, with a height level APIs, HTTP IMAP POP SSH, and a lot of details are present, but we care about the fourth layer, Transport, which has a segment/datagram protocol unit, a readable transmission of data between points on a network functionality, and example for it TCP and UDP.
+
+Internet Protocol Suite, it is the conceptual model for the protocols used in the internet, which is referred to as TCP/IP, it has four layers, link, internet, transport, and Apllication. 
+
+Transmission Control Protocol (TCP), it is widely used in application layer protocols, it create a two way communication between two hosts and provides byte streams, like a 16 bit source port, 16 bit destination port, a 32 bit sequence number, in the ACK contain a 32 bit acknowledgement number, a 4 bit data offset, a 9 flag bits like, NS, CWR, ECE, URG, ACK, URG, ACK, PSH, RST, SYN and FIN, a 16 bit window size, a 16 bit checksum, a 16 bit urgent pointer and a 0-320 bit variable options section.
+
+Connection Establishment, when the client sends a SYN Packet with a random initial sequence number, the server sends a SYN-ACK packet with the acknowledgment number, the client responds with an ACK and an acknowledgment number incremented by one.
