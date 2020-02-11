@@ -1,0 +1,5 @@
+the Queue server runs independently,with the purpose of routing events and messaging between clients, based on the sub/pub cycle. it has the ability to see which clients are connected, to which Queues they are attached and further, to which events they are subscribed. it is tasked with recieving any published messages and distributing it out, and makes sure that subscribed clients don't miss any messages that they might missed in disconnect periods.
+
+a message is a package of information, categorized by queue which is the general bucket the message is in, and events. the payload is the data associated with the event. 
+
+Realtime messages, are published inn real time, which means if the user is disconnected the messages are missed by the client. Queue messages are different, they keep track of of the delivery status of every event/messages, if the user is disconnected the messages are saved in the queue until it can be delivered to the user. 
