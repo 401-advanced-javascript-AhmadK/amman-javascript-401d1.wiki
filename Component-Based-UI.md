@@ -1,0 +1,3 @@
+React, Angular, and Vue, Are component based UI, with these UIs the application is composed of components, that work together to make the application work, classes and functions are used to classify functionality, what is needed is required, render it where we want and check the state. 
+
+React is The component based UI used in this class, it makes everything EASY, to implement the application in the way you see it, with familiar tools. JSX is Javascript that looks like markup. 
