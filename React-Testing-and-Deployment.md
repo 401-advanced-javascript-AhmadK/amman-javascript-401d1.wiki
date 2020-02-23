@@ -1,0 +1,4 @@
+TDD is the core of pro programming, So testing react is  a MUST, When testing React you are test Front-End, Snapshots make assertion on exact rendered markup and state of the application, render testing is similar to snapshots, but with the addition os jQuery-like inspection of the DOM tree, Shallow Testing it executes and renders the called/container component with no children elements. and Mounting which executes full component and children and allows for rendered Virtual DOM and state inspection. 
+
+React Deployment, in development mode uses a node service to create a a live website that refreshes as you write code, it is NOT what is actually deployed, when using the `npm run build` command it runs the root folder and will output a "static website", in the 201 style. deploying to heroku needs special steps. 
+
