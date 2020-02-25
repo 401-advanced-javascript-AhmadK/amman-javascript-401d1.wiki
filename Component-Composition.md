@@ -1,0 +1,3 @@
+Routing, by using the react-router, you can toggle the visibility of components, based on the URL/Route, importing react from 'react-router-dom', eliminates the use of <a> tags, and replaces these tags with <link> component.
+
+there is two types of component compositions, Logical, which is allowing the child to render the sent raw data  as they decide, and logic-less, which is used when the children are already in JSX form (pre-render), and you need to display them as a whole.
