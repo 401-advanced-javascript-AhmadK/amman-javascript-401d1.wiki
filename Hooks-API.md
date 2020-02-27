@@ -1,0 +1,5 @@
+Hooks are used to manage the state in a functional component, they are JavaScript functions, these function are governed by some rules to set them apart, the hooks must be named with a use prefix, the call hooks are not allowed inside loops, conditions or nested functions, and the call hooks from react function components. 
+
+there are some Built in Hooks like, useState() it returns a stateVariable and setterFunction, to manage state in a functional component. 
+
+hooks are an experimental proposal to React. because of the case of not being able to break complex components down any further, because of a stateful logic and can't be extracted to a function or another component. this happens in animations, form handling, connecting to external data sources, and many other cases. this causes Huge components, duplicated logic, and complex patterns. Hooks apply the React philosophy inside the component, rather than just between the components.  
