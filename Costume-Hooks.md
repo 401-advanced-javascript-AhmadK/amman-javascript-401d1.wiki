@@ -1,0 +1,3 @@
+Costume hooks are used to extract duplicated logic from components, share common functionality but not states, and take advantage of useEffect lifecycle. it is mainly used to make a DRY code.costume hooks are like functions we can pass whatever we want as arguments, so they are different than a React component. 
+
+Hooks are exported like functions, they return data or behaviors , the hooks are imported into components, components can re-use the hook functionality as needed, and the hooks do not render. This a proper wiring of a hook.  
