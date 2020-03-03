@@ -1,0 +1,3 @@
+In Authentication and authorization, as from the back-end portion of the class, it solves the problem of checking, if the user is valid to log in, and what roles is the user authorized to have. in the front end there is specific components to help us with this situation. 
+
+<Auth /> component, based of your permissions and login status, it either gives access to a component or not, Redux is not allowed at all, because it will force implementers into specific state management system.
