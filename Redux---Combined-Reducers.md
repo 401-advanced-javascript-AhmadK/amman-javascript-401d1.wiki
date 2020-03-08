@@ -1,0 +1,3 @@
+Combining reduces is only pulling more than one reducer from source and creating a keyed object, any component can reach the store and get one, two, or all components. 
+
+Combining reduces, obey the single responsibility principle which is each reducer should have one part of state to manage, it's more work, and it allows for decoupled logic.  For actions, each reducer has its own actions and creators, but they can dispatch both, this is very powerful, but it needs to be well understood or it'll cause unintended consequences. 
