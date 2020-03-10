@@ -1,0 +1,3 @@
+Redux faces the problem of having "boilerplate" code the have to be written, and no place have the patteren when it comes to handling react applications. the manner in which the store is written differs which makes dealing with other projects a nightmare. 
+
+Redux toolkit, came as a result of recognizing that redux is complicated and it introduced the "Batteries Included, Highly Opinionated" framework. It specifies different means of building a reducer and action set that work together and are easier to understand and integrate. 
