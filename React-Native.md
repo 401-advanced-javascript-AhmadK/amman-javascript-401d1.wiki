@@ -1,0 +1,3 @@
+React Native Ecosystem, is just state and components but no html or css, you still can "style" things using the framework guidelines.
+
+Expo is the dev environment, the online sandbox is Snack, and expo-cli is the equivalent to create-react-app. when running Locally you can use your own device or the official simulator, Apple users can test iPhones(APPLE IS WEIRD -_-), but anyone can test android, but ADB needs to be started from the Android Studio IDE.  
